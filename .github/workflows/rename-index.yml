@@ -1,0 +1,17 @@
+name: Rename uploaded file to index.html
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move uploaded file to index.html
+        run: |
+          git config user.name "DPpressure"
+          git config user.email "dppressuresoftwashing@gmail.com"
+          git mv dp-pressure-soft-washing-website.html index.html
+          git commit -m "Add Google Map embed to footer"
+          git push
