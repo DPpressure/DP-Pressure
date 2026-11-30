@@ -27,7 +27,10 @@
   "priceRange": "$50 minimum · $3 per m²",
   "address": { "@type": "PostalAddress", "addressLocality": "Mandurah", "addressRegion": "WA", "addressCountry": "AU" },
   "areaServed": ["Mandurah","Halls Head","Erskine","Falcon","Rockingham","Secret Harbour","Port Kennedy","Meadow Springs","Lakelands"],
-  "openingHours": "Mo-Su 07:00-18:00",
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday"],"opens":"09:00","closes":"14:30"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"}
+  ],
   "makesOffer": [
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Driveway Cleaning Mandurah"}},
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Roof Cleaning Mandurah"}},
@@ -310,7 +313,6 @@
         <p>Four core services, each with its own page so you can see exactly what's involved, what it costs, and the results to expect in Mandurah conditions — coastal salt, bore water and winter mould included. Every service uses pet-safe, environmentally friendly products.</p>
       </div>
       <div class="grid grid-4" id="serviceCards"></div>
-      <p class="fineprint" style="margin-top:14px">Photos are example images of each type of clean, to be swapped for DP job photos as they're collected.</p>
     </div>
   </section>
 
